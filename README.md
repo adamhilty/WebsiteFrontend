@@ -28,7 +28,7 @@ To run this Angular frontend locally on your machine, follow these steps:
 
 * Node.js installed
 * Angular CLI installed globally
-* *Optional but recommended:* The companion [C# backend repository](https://github.com/robbobthecorncob1/ProfileCore) cloned and running locally.
+* *Optional but recommended:* The companion [C# backend repository](https://github.com/adamhilty/ProfileCore) cloned and running locally.
 
 ### 1. Clone the repository and install dependencies
 
