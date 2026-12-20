@@ -1,4 +1,9 @@
 {
-  "name": "website-frontend",
+  "name": "websitefrontend",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist/websitefrontend/browser"
+  },
   "spa_fallback": "/index.html"
 }
