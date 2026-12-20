@@ -1,0 +1,4 @@
+{
+  "name": "website-frontend",
+  "spa_fallback": "/index.html"
+}
